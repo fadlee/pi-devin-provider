@@ -1,0 +1,35 @@
+{
+  "name": "pi-devin-provider",
+  "version": "0.1.0",
+  "description": "Devin OAuth provider for Pi",
+  "license": "MIT",
+  "author": "fadlee",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fadlee/pi-devin-provider.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fadlee/pi-devin-provider/issues"
+  },
+  "homepage": "https://github.com/fadlee/pi-devin-provider#readme",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "devin",
+    "cognition"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/devin"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
